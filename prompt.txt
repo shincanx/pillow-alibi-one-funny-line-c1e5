@@ -1,0 +1,6 @@
+[BUILDER make.fun e1 — Pillow's Alibi]
+Builder, JANGAN bundle/submit. Slug: u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078. Verifikasi API competition/requirements/entry-fee/quota(0; berbayar/sosial→stop)/leaderboard, brief juri+gate.
+6+ draf berbeda, rank-drafts.py, terkuat+paling beda klaster.
+Kit FRESH https://make.fun/c/<slug>/kit → ~/workspace/makefun/pillow-e1-<rand4>-kitdl, init ~/workspace/makefun/pillow-e1-<rand4>. Flag→karantina rebuild nol.
+main.py stdlib entry.txt exact $MAKEFUN_OUTPUT_DIR. Tulis→jalanin→EDIT→jalanin→commit. README 3 badge LIVE slug, prompt.txt, repo baru, gh-flow push/about/verify, guard PASS.
+Handoff lengkap judul/teks/workdir/kitdir/repo/commit/ranking/zona/quota/guard/karantina.
